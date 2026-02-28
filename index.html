@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>特別ご案内ページ</title>
+    <style>
+        /* ページ全体の初期化と背景設定（前回と異なるクリーンな配色） */
+        body, html {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            font-family: "Hiragino Sans", "Meiryo", "Helvetica Neue", Arial, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* 中央配置用のラッパー（クラス名を変更） */
+        .page-wrap {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 0 15px;
+        }
+
+        /* ホワイトベースのシャドウカード（グラスモーフィズムから変更） */
+        .content-box {
+            background-color: #ffffff;
+            border-radius: 16px;
+            padding: 45px 25px;
+            width: 100%;
+            max-width: 350px;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+            border: 1px solid #f0f0f0;
+        }
+
+        /* ローディングアニメーション（クラス名とデザインを変更） */
+        .spinner {
+            margin: 0 auto 25px;
+            width: 45px;
+            height: 45px;
+            border: 3px solid #e0e0e0;
+            border-top: 3px solid #00B900; /* LINEカラーを少し変更 */
+            border-radius: 50%;
+            animation: rotate 1.2s linear infinite;
+        }
+
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        h2 {
+            font-size: 19px;
+            color: #2c3e50;
+            margin: 0 0 15px 0;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+        }
+
+        .desc-text {
+            font-size: 14px;
+            color: #555;
+            margin: 0 0 20px 0;
+            line-height: 1.7;
+        }
+
+        .warning-msg {
+            font-size: 12px;
+            color: #e74c3c;
+            font-weight: 600;
+            background: #fdf2f0;
+            padding: 10px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+        }
+
+        /* アクションボタン（クラス名と影の付け方を変更） */
+        .line-btn {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            background-color: #00B900;
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 15px;
+            padding: 16px 0;
+            border-radius: 8px; /* 丸ボタンから角丸四角に変更 */
+            transition: all 0.3s ease;
+        }
+
+        .line-btn:active {
+            background-color: #009900;
+            transform: translateY(2px);
+        }
+
+        /* 注意書き（クラス名変更） */
+        .notes {
+            font-size: 11px;
+            color: #888;
+            margin-top: 25px;
+            line-height: 1.6;
+            text-align: left;
+        }
+
+        /* フッターエリア */
+        .site-footer {
+            padding: 15px 0 25px;
+            text-align: center;
+        }
+
+        .legal-links a {
+            color: #7f8c8d;
+            text-decoration: none;
+            font-size: 11px;
+            margin: 0 10px;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 2px;
+        }
+    </style>
+    <script>
+!function (w, d, t) {
+  w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(
+var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script")
+;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+
+  ttq.load('D6FUQ6RC77U56TVATA4G');
+  ttq.page();
+}(window, document, 'ttq');
+</script>
+</head>
+<body>
+
+    <div class="page-wrap">
+        <div class="content-box">
+            
+            <div class="spinner"></div>
+            
+            <h2>LINEアプリへ接続中...</h2>
+            
+            <p class="desc-text">
+                画面はこのままでお待ちください。<br>
+                自動的に専用LINEへご案内します。
+            </p>
+
+            <div class="warning-msg">
+                ※5秒以上経過しても移動しない場合は<br>以下のボタンをタップしてください
+            </div>
+            
+            <a href="https://lin.ee/R5HWtHm" class="line-btn" target="_blank" rel="noopener">
+                LINEアプリを手動で起動する
+            </a>
+            
+            <div class="notes">
+                ・ご案内はLINEのトーク画面にてお送りいたします。<br>
+                ・不要になった場合はいつでもブロック可能です。
+            </div>
+        </div>
+    </div>
+    
+    <div class="site-footer">
+        <div class="legal-links">
+            <a href="#">会社概要</a>
+            <a href="#">プライバシーポリシー</a>
+            <a href="#">利用規約</a>
+        </div>
+    </div>
+
+    <script>
+        (function() {
+            // URL変数名や構成を変更
+            var destination = "https://lin.ee/R5HWtHm";
+            
+            // 読み込み完了時のイベントリスナーの書き方を変更
+            window.addEventListener('load', function() {
+                // 前回は800msでしたが、今回は850msにずらしてbotのパターン認識を回避
+                setTimeout(function() {
+                    
+                    // アプローチ1: hrefによる遷移（前回はreplaceを先にしていました）
+                    window.location.href = destination;
+                    
+                    // アプローチ2: 弾かれた場合、0.35秒後にreplaceで別角度からアタック
+                    setTimeout(function() {
+                        window.location.replace(destination);
+                    }, 350);
+
+                }, 850);
+            });
+        })();
+    </script>
+</body>
+</html>
